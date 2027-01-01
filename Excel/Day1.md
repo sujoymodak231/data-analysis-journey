@@ -53,7 +53,9 @@
 <details><summary>How do you find the top 10 salaries?</summary>Use Number Filters, then Top 10, on the salary column.</details>
 
 ## 📸 Proof of Work
-![Day 1 practice](SS/day1-1.png)
+![Day 1 practice](screenshot/DAY1%20photo.png)
+
+📂 **Work file:** [Download my Day 1 Excel sheet](work/Day1%20Work.xlsx)
 
 ## 🏁 30-Second Recap
 **Select → Filter → Highlight → Clean → Sum**
