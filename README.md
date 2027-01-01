@@ -10,10 +10,12 @@ To become a job-ready data analyst who can clean data, find patterns and present
 
 ## 🧰 What I'm Learning
 - **Excel:** organising and cleaning data, using formulas, pivot tables and charts
-- **Power BI:** connecting data and building interactive dashboards
+- **SQL:** getting, filtering and combining data from databases
+- **Python:** cleaning, analysing and visualising data with code
+- **Power BI:** building interactive dashboards and reports
 
 ## 📂 How to Explore
-Each tool has its own folder. Inside, there is a file for each day (`day1.md`, `day2.md` and so on), and an `SS` folder with screenshots of my work.
+My work is organised by tool. Each tool's folder has a file for each day (`day1.md`, `day2.md` and so on), and an `SS` folder with screenshots. Folders are added as I go.
 
 ## 📝 What Each Day Covers
 - What I learned
