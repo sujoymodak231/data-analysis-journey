@@ -1,62 +1,61 @@
-# 📗 Excel Journal: Day 1
+# 📗 Excel Journal | Day 1: The Comeback 🎬
 
-**📅 1 January 2027** | **Theme:** Back to basics 🔁
+> *Last seen: school days, on Windows 7. Today, Excel and I met again.*
 
-> I first learned some of this at school, on Windows 7. Today I opened that chapter again.
+**🎯 Mission:** Refresh the basics and handle data with confidence.
 
 ---
 
-## 🧭 Meet the Excel Window
+## 🗺️ Chapter 1: Know the Territory
 
 ```
-┌──────────────────────────────────────┐
-│ 🎀 RIBBON  (Home | Insert | Data)    │
-├────┬─────────┬─────────┬─────────────┤
-│    │    A    │    B    │  ⬇️ Column  │
-├────┼─────────┼─────────┼─────────────┤
-│ 1  │  Name   │ Salary  │  ➡️ Row     │
-│ 2  │  Asha   │ [50000] │  📍 Cell B2 │
-├────┴─────────┴─────────┴─────────────┤
-│ 📊 STATUS BAR  (Average, Count, Sum) │
-└──────────────────────────────────────┘
+🎀 RIBBON      [ Home ] [ Insert ] [ Data ]
+               ┌──────┬────────┬────────┐
+               │      │   A    │   B    │ ⬇️ Columns
+               ├──────┼────────┼────────┤
+               │  1   │  Name  │ Salary │ ➡️ Rows
+               │  2   │  Asha  │ 50000  │ 📍 B2 = Cell
+               └──────┴────────┴────────┘
+📊 STATUS BAR  Average | Count | Sum
 ```
 
-| Term | Remember it as |
-|---|---|
-| 🎀 Ribbon | The toolbox on top |
-| 🔲 Grid | The whole sheet of boxes |
-| ➡️ Row | Goes across (1, 2, 3) |
-| ⬇️ Column | Goes down (A, B, C) |
-| 📍 Cell | Where a row and column meet |
-| 📊 Status bar | Quick answers at the bottom |
+- 🎀 **Ribbon:** my toolbox
+- 🔲 **Grid:** the playground of rows and columns
+- ➡️ **Row:** sleeps flat (1, 2, 3)
+- ⬇️ **Column:** stands tall (A, B, C)
+- 📍 **Cell:** where they meet (B2 = column B, row 2)
+- 📊 **Status bar:** answers without formulas
 
-## ⌨️ Selection Shortcuts
+## ⚡ Chapter 2: Keyboard Superpowers
 
-| I want to select | Press |
-|---|---|
-| ⬇️ Full column | `Ctrl` + `Space` |
-| ➡️ Full row | `Shift` + `Space` |
-| 🔲 Full data | `Ctrl` + `A` (click inside the data first) |
+| Power | Keys | 🧠 Hook |
+|---|---|---|
+| Select column | `Ctrl` + `Space` | **C**trl for **C**olumn |
+| Select row | `Shift` + `Space` | The other one is for rows |
+| Select data | `Ctrl` + `A` | **A** for **All** |
+| Filter on/off | `Ctrl` + `Shift` + `L` | Lens on data |
+| Quick sum | `Alt` + `=` | Totals in a flash |
+| Ribbon shortcuts | `Alt` | Letters light up |
 
-## 🧰 My Data Toolkit
+## 🕵️ Chapter 3: Data Detective
 
-| Task | How |
-|---|---|
-| 🔍 Filter rows | `Ctrl` + `Shift` + `L`, then use the column arrow |
-| 🗝️ Alt key | Press `Alt` to see letter shortcuts on the ribbon |
-| 👯 Find duplicates | Home → Conditional Formatting → Highlight Cells Rules → Duplicate Values |
-| 🧹 Remove duplicates | Data → Remove Duplicates |
-| 🏆 Top 10 salaries | Filter arrow → Number Filters → Top 10 |
-| ➕ Quick sum | `Alt` + `=` |
+- 🔍 **Filter:** column arrow → tick what I want. Other rows are hidden, **not deleted**.
+- 👯 **Spot duplicates:** Home → Conditional Formatting → Highlight Cells Rules → Duplicate Values
+- 🧹 **Remove duplicates:** Data → Remove Duplicates (**deletes data**, so keep a copy!)
+- 🏆 **Top 10 salaries:** filter arrow → Number Filters → Top 10
 
-## 🧠 Memory Trick
+## 🎤 Interview Corner
+*Cover the answers and test yourself.*
 
-**Select → Filter → Find → Clean → Total**
+<details><summary>Row vs column?</summary>Rows run across and are numbered. Columns run down and are lettered.</details>
+<details><summary>Filtering vs removing duplicates?</summary>Filtering hides rows. Removing duplicates deletes them.</details>
+<details><summary>Highlight vs remove duplicates?</summary>Highlighting only marks them. Removing keeps the first occurrence and deletes the repeats.</details>
+<details><summary>How do you find the top 10 salaries?</summary>Use Number Filters, then Top 10, on the salary column.</details>
 
-⚠️ Removing duplicates deletes data, so I should work on a copy.
-
-## 📸 My Practice
+## 📸 Proof of Work
 ![Day 1 practice](SS/day1-1.png)
 
-## 🌱 Today's Takeaway
-Revisiting the basics makes the next step easier.
+## 🏁 30-Second Recap
+**Select → Filter → Highlight → Clean → Sum**
+
+> 💬 *Old basics, new purpose.*
