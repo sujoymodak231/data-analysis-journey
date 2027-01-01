@@ -1,37 +1,30 @@
 # 📊 Data Analysis Journey
 
-A structured data analytics portfolio documenting my hands-on learning in Excel, SQL, Python and Power BI through daily tasks, practical exercises and insights.
+A structured data analytics portfolio documenting my hands-on learning in Excel and Power BI through daily tasks, screenshots and insights.
 
 ## 🎯 Objective
 To build strong, job-ready data analysis skills through consistent practice and clear documentation.
 
-## 🛠️ Tools and Progress
+## 🛠️ Tools
 
-| Tool | Focus | Status |
-|------|-------|--------|
-| Excel | Data cleaning, formulas, pivot tables, charts | 🟡 In progress |
-| SQL | Querying, joins, aggregations | ⚪ Upcoming |
-| Python | Analysis with pandas, visualisation | ⚪ Upcoming |
-| Power BI | Data modelling, dashboards | ⚪ Upcoming |
-
-## 📅 Daily Log
-
-| Day | Tool | Topic | Notes |
-|-----|------|-------|-------|
-| 01 | Excel | Introduction to Excel | [View](excel/day-01/) |
+| Tool | Focus | Notes |
+|------|-------|-------|
+| Excel | Data cleaning, formulas, pivot tables, charts | [Day 1](excel/day1.md) |
+| Power BI | Data modelling, DAX, dashboards | [Day 1](power-bi/day1.md) |
 
 ## 📁 Repository Structure
 
     data-analysis-journey/
     ├── README.md
-    └── excel/
-        └── day-01/
-            ├── README.md
-            ├── screenshot.png
-            └── task.xlsx
+    ├── excel/
+    │   ├── day1.md
+    │   └── SS/
+    └── power-bi/
+        ├── day1.md
+        └── SS/
 
 ## 📝 Each Entry Includes
-- Concepts learned
-- Task and approach
-- Screenshots and practice files
-- Challenges faced
+- What I learned
+- Tasks I completed
+- Screenshots of my work
+- Challenges and takeaways
